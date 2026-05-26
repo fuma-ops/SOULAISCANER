@@ -1,0 +1,10 @@
+{
+  "name": "Soul_Scan",
+  "description": "A bilingual spiritual web app providing personalized celestial insight readings, trauma analysis, and numerology.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
